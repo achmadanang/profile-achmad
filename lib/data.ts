@@ -99,8 +99,7 @@ export const projects: Project[] = [
       ],
     },
   },
-  ,
-  {
+    {
     category: "coding",
     size: "small",
     image: "/assets/carlinx.png",
@@ -143,8 +142,7 @@ export const projects: Project[] = [
       ],
     },
   },
-  ,
-  {
+    {
     category: "coding",
     size: "wide",
     image: "/assets/saas.png",
@@ -193,8 +191,7 @@ export const projects: Project[] = [
       ],
     },
   },
-  ,
-  {
+    {
     category: "coding",
     size: "small",
     image: "/assets/seragam.png",
@@ -233,8 +230,7 @@ export const projects: Project[] = [
       ],
     },
   },
-  ,
-  {
+    {
     category: "coding",
     size: "small",
     image: "/assets/erp-pakd.png",
@@ -273,8 +269,7 @@ export const projects: Project[] = [
       ],
     },
   },
-  ,
-  {
+    {
     category: "coding",
     size: "small",
     image: "/assets/kasirku.png",
@@ -307,8 +302,7 @@ export const projects: Project[] = [
       ],
     },
   },
-  ,
-  {
+    {
     category: "coding",
     size: "small",
     image: "/assets/kedai-rejo.png",
@@ -341,8 +335,7 @@ export const projects: Project[] = [
       ],
     },
   },
-  ,
-  {
+    {
     category: "design",
     size: "small",
     icon: Palette,
@@ -352,8 +345,7 @@ export const projects: Project[] = [
     id: { title: "ITATS — Redesign Website Kampus", desc: "Redesign tampilan website kampus untuk memperbaiki usability dan tampilan visual, dengan struktur informasi dan navigasi yang lebih ramah pengguna." },
     en: { title: "ITATS — University Website Redesign", desc: "Redesigned the university website interface to improve usability and visual appearance, focusing on better information structure and user-friendly navigation." },
   },
-  ,
-  {
+    {
     category: "design",
     size: "small",
     icon: Figma,
@@ -363,8 +355,7 @@ export const projects: Project[] = [
     id: { title: "Prototype Kedai Rejo — Coffee Shop", desc: "Prototype UI/UX untuk website coffee shop, fokus di interface login dan interaksi pengguna, dengan pengalaman yang simpel dan intuitif." },
     en: { title: "Kedai Rejo Prototype — Coffee Shop", desc: "A UI/UX prototype for a coffee shop website, focused on the login interface and user interaction, with a simple and intuitive experience." },
   },
-  ,
-  {
+    {
     category: "design",
     size: "small",
     icon: Heart,
