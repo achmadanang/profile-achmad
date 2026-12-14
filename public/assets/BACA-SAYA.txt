@@ -1,0 +1,4 @@
+Taruh foto Anda di folder ini:
+- foto-hero.jpg  (kartu profil di bagian atas, rasio potret ~3:4)
+- foto-about.jpg (kartu ID bergantung di bagian Tentang)
+- proyek1.jpg dst. lalu isi "image" di lib/data.ts, mis. image: "/assets/proyek1.jpg"
